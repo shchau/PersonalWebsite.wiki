@@ -1,4 +1,4 @@
-# Path Finder
+# A Visualization
 
 The Path Finder page is a path finding visualization that uses the A* search algorithm. 
 The grid itself is made by using CSS grid and I've made it so that the size can be easily changed in the Path Finder page file itself.
