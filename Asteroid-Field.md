@@ -1,3 +1,5 @@
+# An Interactive Learning Experience 
+
 The Asteroids page displays a random number of asteroids appearing in set spawn locations with the instructions "Click the Asteroids" on screen when the page loads. 
 The instructions will go away over time or when clicked.  
 
